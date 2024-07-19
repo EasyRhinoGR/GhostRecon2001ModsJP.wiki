@@ -20,8 +20,7 @@
 >*Modによっては、メインのmodフォルダーが別のフォルダー内に入っていることもあります。その際は「modscont.txt」というファイルが入ったフォルダーを「Mods」に移動します。
 >
 正しく行えば、ファイルパスは以下のようになります。
-***
-¥Ghost recon¥Mods¥導入するModのフォルダ¥modscont.txt
+>¥Ghost recon¥Mods¥導入するModのフォルダ¥modscont.txt
 
 
 4)Modフォルダー内の「modscont.txt」を開き、「NAME」欄でmodのゲーム内表示名を確認。
