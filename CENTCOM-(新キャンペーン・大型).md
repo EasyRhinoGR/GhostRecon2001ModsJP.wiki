@@ -6,9 +6,10 @@
 #### 作者:
 
 The CENTCOM Mod Team
+
 (制作チーム詳細はmodのReadme.txtに記載)
 
-#### リリース:
+#### リリース年:
 
 2006年
 
